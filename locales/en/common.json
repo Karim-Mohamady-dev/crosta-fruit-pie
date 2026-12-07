@@ -1,1 +1,262 @@
-{"addToCart":"Add to cart","added":"Added!","address":"Street address","backToCart":"Back to cart","bake1Desc":"A little blueberry pie in a buttery shell, just for one.","bake1Name":"Mini Blueberry Pie","bake2Desc":"Thin apple slices, cinnamon and a golden lattice top.","bake2Name":"Apple Lattice Tart","bake3Desc":"Dark cherries folded into a flaky galette, no dish needed.","bake3Name":"Cherry Galette","bake4Desc":"Sharp lemon curd under soft torched meringue peaks.","bake4Name":"Lemon Meringue Pie","bake5Desc":"Four tiny tarts, two blueberry and two mixed berry.","bake5Name":"Berry Tartlet Box","bake6Desc":"Plums and oats baked under a crunchy brown-sugar crumble.","bake6Name":"Plum Crumble","bakesSub":"Small bakes, same dough, same morning oven.","bakesTitle":"More from the oven","brand":"Crosta","brandTag":"fruit pie bakery","bySlice":"By the slice","cart":"Cart","cartBrowse":"Browse the bakes","cartEmpty":"Your cart is empty. A warm pie is waiting.","cartTitle":"Your cart","checkout":"Checkout","checkoutNote":"Demo only — no payment is taken and nothing is delivered for real.","checkoutTitle":"Demo checkout","city":"City","clearSearch":"Clear search","close":"Close","continueShopping":"Continue shopping","delivery":"Delivery","deliveryFee":"Delivery fee","demo":"Demo","each":"each","email":"Email","errAddress":"Please enter your street address.","errCity":"Please enter your city.","errEmail":"Please enter a valid email address.","errName":"Please enter your name.","flavorApple":"Apple","flavorBlueberry":"Blueberry","flavorCherry":"Cherry","flavorDescApple":"Bramley apples, cinnamon and a little brown sugar.","flavorDescBlueberry":"Wild blueberries, lemon zest and a buttery crumb top.","flavorDescCherry":"Dark cherries with a hint of almond.","flavorDescMixed":"Blueberry, raspberry and blackberry in one pie.","flavorLabel":"Pick your flavor","flavorMixed":"Mixed Berry","footerNote":"Crosta is a demo bakery shop. All prices are demo prices, no payment is taken, and nothing is baked or shipped for real.","footerRights":"All visuals are drawn with CSS and SVG. No photos were used.","footerSource":"An original rebuild inspired by SmartDuke reel 23 (“blueberry”) — the Crosta fruit-pie site, pie at €42. Built from the cover frame only; no source code or assets were copied.","free":"Free","heroCta":"Build your pie","heroEyebrow":"A small bakery that only makes pie","heroSub":"Flaky crust, fruit picked this week, baked at dawn and gone by afternoon. Choose a flavor, take a whole pie or a slice, and we will keep it warm for you.","heroTitle":"Fruit pie, baked like it matters.","name":"Full name","navBakes":"Bakes","navShop":"Shop","navStory":"Our story","noResults":"No bakes match that search. Try another word.","orderNumber":"Order number","orderThanks":"Thank you! Your demo order is in. We will pretend to bake it right away.","orderType":"How would you like it?","perSlice":"per slice","pickup":"Pickup","pickupFree":"Pickup is free — collect from the bakery counter.","pieOfDay":"Pie of the day","placeOrder":"Place demo order","qty":"Quantity","remove":"Remove","searchPlaceholder":"Search pies, tarts, galettes…","searchResults":"results","serves":"Serves 6–8","sliceBuilder":"Build your pie","slicePrice":"Slice","storyBody":"Crosta started with one oven, one recipe and a market stall that sold out by ten in the morning. Ten years later the oven is bigger, but the rule is the same: fruit from nearby farms, dough made by hand every morning, and nothing baked twice.","storyTitle":"One oven, one recipe, every morning.","storyVal1":"Baked daily","storyVal1Body":"Every pie is baked at dawn and never kept overnight.","storyVal2":"Local fruit","storyVal2Body":"Berries and apples from farms within an hour of the bakery.","storyVal3":"Real butter, real sugar","storyVal3Body":"No shortcuts in the crust — just butter, flour and patience.","subtotal":"Subtotal","total":"Total","whole":"Whole pie","wholePie":"Whole pie"}
+{
+  "nav": {
+    "product": "The pies",
+    "features": "What's in it",
+    "how": "Ordering",
+    "pricing": "Prices",
+    "faq": "FAQ",
+    "cta": "Order a pie",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Baked at 6am, out by 9",
+    "title": "Fruit pies, baked this morning",
+    "subtitle": "A butter crust rolled by hand, fruit from the market that week, and no thickener hiding the fruit. Whole pies, 22cm, boxed to travel across the city without the lid touching the top.",
+    "proof": "22cm pies · 6 flavours · baked daily from 6am",
+    "trust": "1,900 pies out of the oven since spring",
+    "photoAlt": "A fruit pie with a lattice crust on a table",
+    "caption": "Blueberry and lemon, 22cm, €42"
+  },
+  "panel": {
+    "label": "Today's bake",
+    "note": "Anything left at 7pm goes to the neighbourhood kitchen, never back in the fridge.",
+    "items": [
+      {
+        "name": "Blueberry & lemon",
+        "meta": "Baked 06:10 · 4 left",
+        "value": "€42"
+      },
+      {
+        "name": "Apple & cardamom",
+        "meta": "Baked 06:40 · 6 left",
+        "value": "€38"
+      },
+      {
+        "name": "Cherry & almond",
+        "meta": "Baked 07:05 · 2 left",
+        "value": "€46"
+      },
+      {
+        "name": "Fig & honey",
+        "meta": "Fridays only · order by 5pm",
+        "value": "€44"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "6am",
+        "label": "the oven goes on, every day"
+      },
+      {
+        "value": "22",
+        "label": "cm pies, six to eight slices"
+      },
+      {
+        "value": "4",
+        "label": "hours from oven to your table, at most"
+      },
+      {
+        "value": "0",
+        "label": "pies kept overnight for tomorrow"
+      }
+    ],
+    "note": "A pie is a same-day thing. We bake to the day's orders and a few extra."
+  },
+  "problem": {
+    "eyebrow": "Why Crosta",
+    "title": "Most pies are sweet and forgettable",
+    "text": "A crust that tastes of nothing, a filling thickened to jam, and fruit that came out of a tin in January. A fruit pie should taste like the fruit and the butter, in that order.",
+    "items": [
+      {
+        "title": "Butter, not shortening",
+        "text": "A 3-2-1 crust with cold butter, rested twice, so it shatters instead of bending."
+      },
+      {
+        "title": "Fruit from this week",
+        "text": "We buy at the market on the morning we bake, and the flavour changes with the season, as it should."
+      },
+      {
+        "title": "No cornstarch wall",
+        "text": "Just fruit, sugar and a little lemon. If it runs on the plate, that is the point."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "What's in it",
+    "title": "What is in a pie",
+    "items": [
+      {
+        "title": "The crust",
+        "text": "Flour, cold butter, a little sugar and salt, water. Rested twice before it is rolled."
+      },
+      {
+        "title": "The fruit",
+        "text": "Bought that morning, never frozen, and never more than a day old in the fridge."
+      },
+      {
+        "title": "The sugar",
+        "text": "Less than you expect, so the fruit leads. The lattice gets a raw sugar crust for the top."
+      },
+      {
+        "title": "The box",
+        "text": "A rigid box with a raised lid, so the pie arrives with its crust intact."
+      },
+      {
+        "title": "Warm it right",
+        "text": "Twelve minutes at 160°C brings it back. The card in the box says how, in Arabic and English."
+      },
+      {
+        "title": "Slice it clean",
+        "text": "Cold, with a hot knife. Six slices for a dessert, eight for a table."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Ordering",
+    "title": "Ordering a pie",
+    "items": [
+      {
+        "title": "Pick the day",
+        "text": "We bake to order. Order before 5pm for tomorrow, or take what is left from today's bake."
+      },
+      {
+        "title": "Pick up or delivery",
+        "text": "Pickup in Zamalek until 7pm, or delivery across Cairo in a rigid box for €6."
+      },
+      {
+        "title": "Warm and slice",
+        "text": "Twelve minutes at 160°C, ten minutes to rest, then a hot knife. That is the whole method."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Customers",
+    "title": "What people order again",
+    "items": [
+      {
+        "quote": "The blueberry one is the only pie I have had in Cairo where the fruit still tastes like fruit and not like jam. The crust actually shatters.",
+        "name": "Yasmin Farid",
+        "role": "Zamalek, orders most Fridays",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "Ordered two for a dinner of eight. They arrived warm in a box that did not touch the top, and there was nothing left to wrap.",
+        "name": "Tarek Nassar",
+        "role": "Maadi",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Prices",
+    "title": "What a pie costs",
+    "subtitle": "One size, 22cm, six to eight slices. Delivery across Cairo is €6 in a rigid box.",
+    "monthly": "Pickup",
+    "yearly": "Delivery",
+    "yearlyNote": "+€6 in Cairo",
+    "note": "Prices in EUR per pie.",
+    "popular": "The one people reorder",
+    "tiers": [
+      {
+        "name": "Apple & cardamom",
+        "desc": "All year",
+        "priceMonthly": "€38",
+        "priceYearly": "€44",
+        "period": "per pie",
+        "features": [
+          "22cm",
+          "Butter crust",
+          "Six to eight slices",
+          "Boxed to travel"
+        ],
+        "cta": "Order a pie"
+      },
+      {
+        "name": "Blueberry & lemon",
+        "desc": "All year",
+        "priceMonthly": "€42",
+        "priceYearly": "€48",
+        "period": "per pie",
+        "features": [
+          "22cm",
+          "Butter crust",
+          "Lattice top",
+          "Raw sugar crust"
+        ],
+        "cta": "Order a pie"
+      },
+      {
+        "name": "Cherry & almond",
+        "desc": "While cherries last",
+        "priceMonthly": "€46",
+        "priceYearly": "€52",
+        "period": "per pie",
+        "features": [
+          "22cm",
+          "Butter crust",
+          "Almond cream base",
+          "Boxed to travel"
+        ],
+        "cta": "Order a pie"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you order",
+    "items": [
+      {
+        "q": "How long does a pie keep?",
+        "a": "Two days at room temperature, three in the fridge. Warm it for twelve minutes at 160°C and it comes back."
+      },
+      {
+        "q": "Can I order for a specific time?",
+        "a": "Yes, choose a pickup window between 9am and 7pm. For delivery we give a two-hour window the day before."
+      },
+      {
+        "q": "Do you do a whole table?",
+        "a": "Four pies or more for an event, ordered three days ahead, with a 10% discount and a delivery slot you choose."
+      }
+    ]
+  },
+  "final": {
+    "title": "Order a pie",
+    "text": "Baked the morning you need it, boxed to travel, warm in twelve minutes.",
+    "cta": "Order a pie",
+    "note": "Pickup in Zamalek · Delivery across Cairo",
+    "photoAlt": "A slice of fruit pie on a plate"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Order a pie",
+    "errorRequired": "Enter your email to start the order.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. Your order link is on its way.",
+    "privacyNote": "We use your email only for the order."
+  },
+  "footer": {
+    "tagline": "Fruit pies baked every morning in small batches, boxed to travel across Cairo.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Crosta keeps your order details and nothing else.",
+    "termsText": "This is a demo terms notice. Pies are baked to order and cannot be returned once collected."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your language and your last order.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Today's bake",
+    "backTop": "Back to top"
+  }
+}
